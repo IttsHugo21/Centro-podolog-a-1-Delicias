@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Centro Podológico Delicias | Podólogo en Zaragoza</title>
+    <meta name="description" content="Centro Podológico Delicias en Zaragoza. Cuidamos de la salud de tus pies. Especialistas en quiropodia, biomecánica y plantillas. Amigables con la comunidad LGBTQ+.">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- FontAwesome para Iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Configuración personalizada de Tailwind -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            light: '#e0f2fe',
+                            DEFAULT: '#0284c7', // Azul médico
+                            dark: '#0369a1',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Estilos adicionales para modales y scroll */
+        .modal-open { overflow: hidden; }
+        .legal-content h2 { font-size: 1.5rem; font-weight: 600; margin-top: 1.5rem; margin-bottom: 0.75rem; color: #0f172a; }
+        .legal-content p { margin-bottom: 1rem; color: #475569; line-height: 1.6; }
+        .legal-content ul { list-style-type: disc; margin-left: 1.5rem; margin-bottom: 1rem; color: #475569; }
+    </style>
+</head>
+<body class="font-sans text-slate-800 bg-slate-50 antialiased flex flex-col min-h-screen">
+
+    <!-- Navegación -->
+    <nav class="fixed w-full bg-white/95 backdrop-blur-sm shadow-sm z-40 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20">
+                <div class="flex items-center">
+                    <a href="#" class="flex items-center gap-2 group">
+                        <div class="w-10 h-10 bg-brand rounded-lg flex items-center justify-center text-white group-hover:bg-brand-dark transition-colors">
+                            <i class="fa-solid fa-shoe-prints text-xl"></i>
+                        </div>
+                        <span class="font-bold text-xl text-slate-900 tracking-tight">Centro Podológico<br><span class="text-brand">Delicias</span></span>
+                    </a>
+                </div>
+                
+                <!-- Menú Desktop -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#inicio" class="text-slate-600 hover:text-brand font-medium transition-colors">Inicio</a>
+                    <a href="#servicios" class="text-slate-600 hover:text-brand font-medium transition-colors">Servicios</a>
+                    <a href="#resenas" class="text-slate-600 hover:text-brand font-medium transition-colors">Reseñas</a>
+                    <a href="#contacto" class="text-slate-600 hover:text-brand font-medium transition-colors">Contacto</a>
+                    <a href="tel:976343625" class="bg-brand text-white px-5 py-2.5 rounded-full font-medium hover:bg-brand-dark transition-colors shadow-md shadow-brand/30 flex items-center gap-2">
+                        <i class="fa-solid fa-phone"></i> 976 34 36 25
+                    </a>
+                </div>
+
+                <!-- Botón Menú Móvil -->
+                <div class="flex items-center md:hidden">
+                    <button id="mobile-menu-btn" class="text-slate-600 hover:text-brand focus:outline-none">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Menú Móvil Desplegable -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-100">
+            <div class="px-4 pt-2 pb-6 space-y-1 shadow-lg">
+                <a href="#inicio" class="block px-3 py-3 text-base font-medium text-slate-700 hover:text-brand hover:bg-slate-50 rounded-md">Inicio</a>
+                <a href="#servicios" class="block px-3 py-3 text-base font-medium text-slate-700 hover:text-brand hover:bg-slate-50 rounded-md">Servicios</a>
+                <a href="#resenas" class="block px-3 py-3 text-base font-medium text-slate-700 hover:text-brand hover:bg-slate-50 rounded-md">Reseñas</a>
+                <a href="#contacto" class="block px-3 py-3 text-base font-medium text-slate-700 hover:text-brand hover:bg-slate-50 rounded-md">Contacto</a>
+                <a href="tel:976343625" class="mt-4 block w-full text-center bg-brand text-white px-5 py-3 rounded-full font-medium hover:bg-brand-dark transition-colors">
+                    <i class="fa-solid fa-phone mr-2"></i> Llámanos ahora
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="flex-grow pt-20">
+        <!-- Hero Section -->
+        <section id="inicio" class="relative bg-white overflow-hidden">
+            <div class="max-w-7xl mx-auto">
+                <div class="relative z-10 pb-8 bg-white sm:pb-16 md:pb-20 lg:max-w-2xl lg:w-full lg:pb-28 xl:pb-32 pt-10 sm:pt-16 lg:pt-20">
+                    <main class="mt-10 mx-auto max-w-7xl px-4 sm:mt-12 sm:px-6 md:mt-16 lg:mt-20 lg:px-8 xl:mt-28">
+                        <div class="sm:text-center lg:text-left">
+                            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-yellow-100 text-yellow-800 text-sm font-semibold mb-6">
+                                <i class="fa-solid fa-star text-yellow-500"></i>
+                                4,8 (38 reseñas)
+                            </div>
+                            <h1 class="text-4xl tracking-tight font-extrabold text-slate-900 sm:text-5xl md:text-6xl">
+                                <span class="block xl:inline">La salud de tus pies en</span>
+                                <span class="block text-brand">las mejores manos</span>
+                            </h1>
+                            <p class="mt-3 text-base text-slate-500 sm:mt-5 sm:text-lg sm:max-w-xl sm:mx-auto md:mt-5 md:text-xl lg:mx-0">
+                                En el Centro Podológico Delicias somos especialistas en el cuidado integral del pie. Ofrecemos tratamientos personalizados para garantizar tu bienestar y mejorar tu calidad de vida paso a paso.
+                            </p>
+                            <div class="mt-4 flex items-center gap-2 text-sm text-slate-600 sm:justify-center lg:justify-start">
+                                <i class="fa-solid fa-rainbow text-pink-500"></i>
+                                <span>Espacio seguro y amigable con la comunidad LGBTQ+</span>
+                            </div>
+                            <div class="mt-5 sm:mt-8 sm:flex sm:justify-center lg:justify-start">
+                                <div class="rounded-md shadow">
+                                    <a href="#contacto" class="w-full flex items-center justify-center px-8 py-3 border border-transparent text-base font-medium rounded-md text-white bg-brand hover:bg-brand-dark md:py-4 md:text-lg md:px-10 transition-colors">
+                                        Pedir Cita
+                                    </a>
+                                </div>
+                                <div class="mt-3 sm:mt-0 sm:ml-3">
+                                    <a href="#servicios" class="w-full flex items-center justify-center px-8 py-3 border border-slate-300 text-base font-medium rounded-md text-slate-700 bg-white hover:bg-slate-50 md:py-4 md:text-lg md:px-10 transition-colors">
+                                        Ver Servicios
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </main>
+                </div>
+            </div>
+            <div class="lg:absolute lg:inset-y-0 lg:right-0 lg:w-1/2">
+                <!-- Imagen placeholder de clínica -->
+                <img class="h-56 w-full object-cover sm:h-72 md:h-96 lg:w-full lg:h-full" src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Instalaciones del Centro Podológico Médico">
+            </div>
+        </section>
+
+        <!-- Servicios Section -->
+        <section id="servicios" class="py-16 bg-slate-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center">
+                    <h2 class="text-base text-brand font-semibold tracking-wide uppercase">Especialidades</h2>
+                    <p class="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-slate-900 sm:text-4xl">
+                        Nuestros Servicios Podológicos
+                    </p>
+                    <p class="mt-4 max-w-2xl text-xl text-slate-500 mx-auto">
+                        Tratamientos integrales adaptados a las necesidades específicas de cada paciente.
+                    </p>
+                </div>
+
+                <div class="mt-16">
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                        <!-- Servicio 1 -->
+                        <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100 hover:shadow-md transition-shadow">
+                            <div class="w-12 h-12 inline-flex items-center justify-center rounded-lg bg-brand-light text-brand mb-4">
+                                <i class="fa-solid fa-scissors text-xl"></i>
+                            </div>
+                            <h3 class="text-lg font-bold text-slate-900 mb-2">Quiropodia</h3>
+                            <p class="text-slate-600 text-sm">Tratamiento de callosidades, durezas, alteraciones en las uñas (uñas encarnadas, engrosadas) y cuidado general del pie.</p>
+                        </div>
+                        <!-- Servicio 2 -->
+                        <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100 hover:shadow-md transition-shadow">
+                            <div class="w-12 h-12 inline-flex items-center justify-center rounded-lg bg-brand-light text-brand mb-4">
+                                <i class="fa-solid fa-person-walking text-xl"></i>
+                            </div>
+                            <h3 class="text-lg font-bold text-slate-900 mb-2">Estudio Biomecánico</h3>
+                            <p class="text-slate-600 text-sm">Análisis exhaustivo de la marcha y la pisada para detectar y prevenir anomalías posturales o lesiones deportivas.</p>
+                        </div>
+                        <!-- Servicio 3 -->
+                        <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100 hover:shadow-md transition-shadow">
+                            <div class="w-12 h-12 inline-flex items-center justify-center rounded-lg bg-brand-light text-brand mb-4">
+                                <i class="fa-solid fa-shoe-prints text-xl"></i>
+                            </div>
+                            <h3 class="text-lg font-bold text-slate-900 mb-2">Plantillas a Medida</h3>
+                            <p class="text-slate-600 text-sm">Diseño y confección de soportes plantares personalizados adaptados a tu patología, calzado y actividad diaria.</p>
+                        </div>
+                        <!-- Servicio 4 -->
+                        <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100 hover:shadow-md transition-shadow">
+                            <div class="w-12 h-12 inline-flex items-center justify-center rounded-lg bg-brand-light text-brand mb-4">
+                                <i class="fa-solid fa-kit-medical text-xl"></i>
+                            </div>
+                            <h3 class="text-lg font-bold text-slate-900 mb-2">Pie Diabético</h3>
+                            <p class="text-slate-600 text-sm">Prevención, cuidado, control y tratamiento de úlceras o complicaciones derivadas de la diabetes.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Información y Reseñas -->
+        <section id="resenas" class="py-16 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="bg-brand rounded-2xl shadow-xl overflow-hidden">
+                    <div class="grid grid-cols-1 md:grid-cols-2">
+                        <div class="p-8 md:p-12 text-white flex flex-col justify-center">
+                            <h2 class="text-3xl font-bold mb-4">Lo que dicen de nosotros</h2>
+                            <div class="flex items-center gap-4 mb-6">
+                                <div class="text-4xl font-extrabold">4,8</div>
+                                <div>
+                                    <div class="flex text-yellow-400 text-sm">
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star-half-stroke"></i>
+                                    </div>
+                                    <div class="text-brand-light text-sm mt-1">Basado en 38 reseñas de Google</div>
+                                </div>
+                            </div>
+                            <blockquote class="italic text-lg text-brand-light mb-6 border-l-4 border-white pl-4">
+                                "Excelente trato y profesionalidad. Me solucionaron un problema de pisada que llevaba arrastrando meses. 100% recomendables."
+                            </blockquote>
+                            <a href="https://www.google.com/search?q=Centro+Podol%C3%B3gico+Delicias+Zaragoza" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-white font-semibold hover:text-brand-light transition-colors w-max">
+                                Ver todas las reseñas en Google <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                        <div class="hidden md:block relative">
+                            <!-- Imagen de tratamiento podológico -->
+                            <img src="https://images.unsplash.com/photo-1542848284-8afa78a08ccb?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Tratamiento podológico en clínica" class="absolute inset-0 w-full h-full object-cover">
+                            <div class="absolute inset-0 bg-brand/20 mix-blend-multiply"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contacto y Localización -->
+        <section id="contacto" class="py-16 bg-slate-50 border-t border-slate-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                    
+                    <!-- Info de Contacto -->
+                    <div>
+                        <h2 class="text-3xl font-bold text-slate-900 mb-6">Contacta con nosotros</h2>
+                        <p class="text-slate-600 mb-8">¿Necesitas una consulta? Llámanos o ven a visitarnos a nuestra clínica en el barrio de Delicias, Zaragoza.</p>
+                        
+                        <div class="space-y-6">
+                            <div class="flex items-start">
+                                <div class="flex-shrink-0">
+                                    <div class="flex items-center justify-center h-12 w-12 rounded-md bg-brand text-white">
+                                        <i class="fa-solid fa-location-dot text-xl"></i>
+                                    </div>
+                                </div>
+                                <div class="ml-4">
+                                    <h3 class="text-lg leading-6 font-medium text-slate-900">Dirección</h3>
+                                    <p class="mt-2 text-base text-slate-600">
+                                        C. de Escoriaza y Fabro, 22-36, local<br>
+                                        Delicias, 50010 Zaragoza
+                                    </p>
+                                    <p class="mt-1 text-sm text-slate-500">Plus Code: M432+PQ Zaragoza</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start">
+                                <div class="flex-shrink-0">
+                                    <div class="flex items-center justify-center h-12 w-12 rounded-md bg-brand text-white">
+                                        <i class="fa-solid fa-phone text-xl"></i>
+                                    </div>
+                                </div>
+                                <div class="ml-4">
+                                    <h3 class="text-lg leading-6 font-medium text-slate-900">Teléfono</h3>
+                                    <p class="mt-2 text-base text-slate-600">
+                                        <a href="tel:976343625" class="hover:text-brand font-semibold">976 34 36 25</a>
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start">
+                                <div class="flex-shrink-0">
+                                    <div class="flex items-center justify-center h-12 w-12 rounded-md bg-brand text-white">
+                                        <i class="fa-solid fa-clock text-xl"></i>
+                                    </div>
+                                </div>
+                                <div class="ml-4">
+                                    <h3 class="text-lg leading-6 font-medium text-slate-900">Horario</h3>
+                                    <p class="mt-2 text-base text-slate-600">
+                                        Lunes a Viernes<br>
+                                        Abierto · Cierre: 20:00
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="mt-8 flex gap-4">
+                            <a href="https://www.google.com/maps/dir/?api=1&destination=C.+de+Escoriaza+y+Fabro,+22-36,+Zaragoza" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-slate-900 text-white px-5 py-2.5 rounded-lg font-medium hover:bg-slate-800 transition-colors">
+                                <i class="fa-solid fa-route"></i> Cómo llegar
+                            </a>
+                            <button onclick="shareLink()" class="inline-flex items-center gap-2 bg-white border border-slate-300 text-slate-700 px-5 py-2.5 rounded-lg font-medium hover:bg-slate-50 transition-colors">
+                                <i class="fa-solid fa-share-nodes"></i> Compartir
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Mapa -->
+                    <div class="h-96 lg:h-auto min-h-[400px] rounded-xl overflow-hidden shadow-lg border border-slate-200">
+                        <iframe 
+                            src="https://maps.google.com/maps?q=C.%20de%20Escoriaza%20y%20Fabro,%2022-36,%20Zaragoza&t=&z=15&ie=UTF8&iwloc=&output=embed" 
+                            width="100%" 
+                            height="100%" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 pt-12 pb-8 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+                <div>
+                    <span class="font-bold text-2xl text-white tracking-tight flex items-center gap-2 mb-4">
+                        <i class="fa-solid fa-shoe-prints text-brand"></i>
+                        Centro Podológico Delicias
+                    </span>
+                    <p class="text-slate-400 text-sm mb-4">
+                        Tu clínica podológica de confianza en el barrio de Delicias, Zaragoza. Cuidamos de tus pasos para mejorar tu vida.
+                    </p>
+                    <div class="flex items-center gap-2 text-xs text-slate-400 bg-slate-800 w-max px-3 py-1.5 rounded">
+                        <i class="fa-solid fa-rainbow text-pink-500"></i> Amigable con la comunidad LGBTQ+
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="text-white font-semibold mb-4 uppercase text-sm tracking-wider">Enlaces Rápidos</h4>
+                    <ul class="space-y-2 text-slate-400 text-sm">
+                        <li><a href="#inicio" class="hover:text-white transition-colors">Inicio</a></li>
+                        <li><a href="#servicios" class="hover:text-white transition-colors">Servicios</a></li>
+                        <li><a href="#resenas" class="hover:text-white transition-colors">Reseñas</a></li>
+                        <li><a href="#contacto" class="hover:text-white transition-colors">Contacto</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-white font-semibold mb-4 uppercase text-sm tracking-wider">Información Legal</h4>
+                    <ul class="space-y-2 text-slate-400 text-sm">
+                        <li><button onclick="openModal('modal-aviso')" class="hover:text-white transition-colors">Aviso Legal</button></li>
+                        <li><button onclick="openModal('modal-privacidad')" class="hover:text-white transition-colors">Política de Privacidad</button></li>
+                        <li><button onclick="openModal('modal-cookies')" class="hover:text-white transition-colors">Política de Cookies</button></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="pt-8 border-t border-slate-800 text-center text-slate-500 text-sm">
+                <p>&copy; <span id="year"></span> Centro Podológico Delicias. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==========================================
+         Capa 1: BANNER DE COOKIES 
+         ========================================== -->
+    <div id="cookie-banner" class="fixed bottom-0 left-0 right-0 bg-slate-900 border-t border-slate-700 shadow-2xl z-50 transform transition-transform duration-500 translate-y-0 p-4 md:p-6">
+        <div class="max-w-7xl mx-auto flex flex-col lg:flex-row items-center justify-between gap-4">
+            <div class="text-slate-300 text-sm leading-relaxed max-w-4xl">
+                <p class="mb-2 font-semibold text-white">Uso de cookies</p>
+                Utilizamos cookies propias y de terceros para fines analíticos y para mostrarle publicidad personalizada en base a un perfil elaborado a partir de sus hábitos de navegación. Puede aceptar todas las cookies pulsando el botón "Aceptar", rechazarlas en "Rechazar" o leer más sobre ellas en nuestra <button onclick="openModal('modal-cookies')" class="text-brand hover:underline font-medium">Política de Cookies</button>.
+            </div>
+            <div class="flex flex-shrink-0 gap-3 w-full lg:w-auto justify-end">
+                <button onclick="acceptCookies(false)" class="flex-1 lg:flex-none px-4 py-2 border border-slate-500 text-slate-300 hover:text-white hover:border-slate-400 rounded-md text-sm font-medium transition-colors">
+                    Rechazar
+                </button>
+                <button onclick="acceptCookies(true)" class="flex-1 lg:flex-none px-4 py-2 bg-brand text-white hover:bg-brand-dark rounded-md text-sm font-medium transition-colors">
+                    Aceptar todas
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==========================================
+         PÁGINAS LEGALES (Modales)
+         ========================================== -->
+
+    <!-- Modal: Aviso Legal -->
+    <div id="modal-aviso" class="fixed inset-0 z-50 hidden" aria-labelledby="modal-title" role="dialog" aria-modal="true">
+        <div class="fixed inset-0 bg-slate-900/75 transition-opacity backdrop-blur-sm" aria-hidden="true" onclick="closeModal('modal-aviso')"></div>
+        <div class="fixed inset-0 z-10 overflow-y-auto">
+            <div class="flex min-h-full items-end justify-center p-4 text-center sm:items-center sm:p-0">
+                <div class="relative transform overflow-hidden rounded-lg bg-white text-left shadow-xl transition-all sm:my-8 sm:w-full sm:max-w-4xl">
+                    <div class="bg-white px-4 pb-4 pt-5 sm:p-6 sm:pb-4 relative">
+                        <button onclick="closeModal('modal-aviso')" class="absolute top-4 right-4 text-slate-400 hover:text-slate-500">
+                            <i class="fa-solid fa-xmark text-2xl"></i>
+                        </button>
+                        <div class="sm:flex sm:items-start">
+                            <div class="mt-3 text-left sm:mt-0 sm:text-left w-full legal-content">
+                                <h1 class="text-2xl font-bold text-slate-900 mb-6 border-b pb-4">Aviso Legal</h1>
+                                
+                                <h2>1. Datos Identificativos</h2>
+                                <p>En cumplimiento con el deber de información recogido en artículo 10 de la Ley 34/2002, de 11 de julio, de Servicios de la Sociedad de la Información y del Comercio Electrónico, a continuación se reflejan los siguientes datos:</p>
+                                <ul>
+                                    <li><strong>Titular:</strong> Centro Podológico Delicias (Datos ficticios para demostración)</li>
+                                    <li><strong>NIF/CIF:</strong> B-12345678</li>
+                                    <li><strong>Domicilio:</strong> C. de Escoriaza y Fabro, 22-36, local, Delicias, 50010 Zaragoza</li>
+                                    <li><strong>Teléfono:</strong> 976 34 36 25</li>
+                                    <li><strong>Correo electrónico:</strong> info@centropodologicodelicias.es</li>
+                                    <li><strong>Número de Colegiado:</strong> Col. XXXXX del Colegio Oficial de Podólogos de Aragón.</li>
+                                    <li><strong>Registro Sanitario:</strong> Nº XXXXX</li>
+                                </ul>
+
+                                <h2>2. Usuarios</h2>
+                                <p>El acceso y/o uso de este portal atribuye la condición de USUARIO, que acepta, desde dicho acceso y/o uso, las Condiciones Generales de Uso aquí reflejadas. Las citadas Condiciones serán de aplicación independientemente de las Condiciones Generales de Contratación que en su caso resulten de obligado cumplimiento.</p>
+
+                                <h2>3. Uso del Portal</h2>
+                                <p>La página web proporciona el acceso a multitud de informaciones, servicios, programas o datos (en adelante, "los contenidos") en Internet pertenecientes al Titular o a sus licenciantes a los que el USUARIO pueda tener acceso. El USUARIO asume la responsabilidad del uso del portal.</p>
+
+                                <h2>4. Propiedad Intelectual e Industrial</h2>
+                                <p>El Titular por sí o como cesionaria, es titular de todos los derechos de propiedad intelectual e industrial de su página web, así como de los elementos contenidos en la misma (a título enunciativo, imágenes, sonido, audio, vídeo, software o textos; marcas o logotipos, combinaciones de colores, estructura y diseño, selección de materiales usados, programas de ordenador necesarios para su funcionamiento, acceso y uso, etc.), titularidad del Titular o bien de sus licenciantes. Todos los derechos reservados.</p>
+
+                                <h2>5. Exclusión de Garantías y Responsabilidad</h2>
+                                <p>El Titular no se hace responsable, en ningún caso, de los daños y perjuicios de cualquier naturaleza que pudieran ocasionar, a título enunciativo: errores u omisiones en los contenidos, falta de disponibilidad del portal o la transmisión de virus o programas maliciosos o lesivos en los contenidos, a pesar de haber adoptado todas las medidas tecnológicas necesarias para evitarlo.</p>
+
+                                <h2>6. Modificaciones</h2>
+                                <p>El Titular se reserva el derecho de efectuar sin previo aviso las modificaciones que considere oportunas en su portal, pudiendo cambiar, suprimir o añadir tanto los contenidos y servicios que se presten a través de la misma como la forma en la que éstos aparezcan presentados o localizados en su portal.</p>
+
+                                <h2>7. Legislación Aplicable y Jurisdicción</h2>
+                                <p>La relación entre el Titular y el USUARIO se regirá por la normativa española vigente y cualquier controversia se someterá a los Juzgados y tribunales de la ciudad de Zaragoza.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-slate-50 px-4 py-3 sm:flex sm:flex-row-reverse sm:px-6">
+                        <button type="button" onclick="closeModal('modal-aviso')" class="inline-flex w-full justify-center rounded-md bg-brand px-3 py-2 text-sm font-semibold text-white shadow-sm hover:bg-brand-dark sm:ml-3 sm:w-auto">Cerrar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal: Política de Privacidad -->
+    <div id="modal-privacidad" class="fixed inset-0 z-50 hidden" aria-labelledby="modal-title" role="dialog" aria-modal="true">
+        <div class="fixed inset-0 bg-slate-900/75 transition-opacity backdrop-blur-sm" aria-hidden="true" onclick="closeModal('modal-privacidad')"></div>
+        <div class="fixed inset-0 z-10 overflow-y-auto">
+            <div class="flex min-h-full items-end justify-center p-4 text-center sm:items-center sm:p-0">
+                <div class="relative transform overflow-hidden rounded-lg bg-white text-left shadow-xl transition-all sm:my-8 sm:w-full sm:max-w-4xl">
+                    <div class="bg-white px-4 pb-4 pt-5 sm:p-6 sm:pb-4 relative">
+                        <button onclick="closeModal('modal-privacidad')" class="absolute top-4 right-4 text-slate-400 hover:text-slate-500">
+                            <i class="fa-solid fa-xmark text-2xl"></i>
+                        </button>
+                        <div class="sm:flex sm:items-start">
+                            <div class="mt-3 text-left sm:mt-0 sm:text-left w-full legal-content">
+                                <h1 class="text-2xl font-bold text-slate-900 mb-6 border-b pb-4">Política de Privacidad</h1>
+                                
+                                <p>En Centro Podológico Delicias valoramos y protegemos su privacidad. Esta política explica cómo recopilamos, usamos y protegemos sus datos personales conforme al Reglamento General de Protección de Datos (RGPD) y la Ley Orgánica 3/2018 (LOPDGDD).</p>
+
+                                <h2>1. Responsable del Tratamiento</h2>
+                                <ul>
+                                    <li><strong>Identidad:</strong> Centro Podológico Delicias</li>
+                                    <li><strong>Dirección:</strong> C. de Escoriaza y Fabro, 22-36, local, Delicias, 50010 Zaragoza</li>
+                                    <li><strong>Teléfono:</strong> 976 34 36 25</li>
+                                    <li><strong>Email:</strong> info@centropodologicodelicias.es</li>
+                                </ul>
+
+                                <h2>2. Finalidad del Tratamiento</h2>
+                                <p>Tratamos la información que nos facilitan las personas interesadas con el fin de:</p>
+                                <ul>
+                                    <li>Prestar los servicios de podología solicitados.</li>
+                                    <li>Gestionar la historia clínica del paciente.</li>
+                                    <li>Gestionar citas y agenda.</li>
+                                    <li>Facturación y gestión administrativa y contable.</li>
+                                    <li>Responder a consultas enviadas a través de la web o teléfono.</li>
+                                </ul>
+
+                                <h2>3. Legitimación</h2>
+                                <p>La base legal para el tratamiento de sus datos es la ejecución de un contrato de prestación de servicios médicos/podológicos y el consentimiento expreso del interesado. Para los datos de salud (categoría especial), la legitimación es la prestación de asistencia sanitaria o tratamiento médico (Art. 9.2.h del RGPD).</p>
+
+                                <h2>4. Conservación de los Datos</h2>
+                                <p>Los datos personales proporcionados se conservarán mientras se mantenga la relación comercial o de atención sanitaria, y posteriormente durante los plazos legalmente exigidos (por ejemplo, la historia clínica debe conservarse un mínimo de 5 años según la Ley 41/2002 de Autonomía del Paciente).</p>
+
+                                <h2>5. Destinatarios</h2>
+                                <p>No se cederán datos a terceros, salvo obligación legal. Sin embargo, para la correcta prestación del servicio, sus datos podrían ser comunicados a administraciones públicas, bancos (para cobros) y asesores fiscales.</p>
+
+                                <h2>6. Derechos de los Interesados</h2>
+                                <p>Cualquier persona tiene derecho a obtener confirmación sobre si estamos tratando datos personales que les conciernan, o no. Las personas interesadas tienen derecho a:</p>
+                                <ul>
+                                    <li>Acceder a sus datos personales.</li>
+                                    <li>Solicitar la rectificación de los datos inexactos.</li>
+                                    <li>Solicitar su supresión cuando, entre otros motivos, los datos ya no sean necesarios para los fines que fueron recogidos.</li>
+                                    <li>Solicitar la limitación de su tratamiento.</li>
+                                    <li>Oponerse al tratamiento.</li>
+                                    <li>Solicitar la portabilidad de los datos.</li>
+                                </ul>
+                                <p>Puede ejercer estos derechos enviando un correo electrónico a info@centropodologicodelicias.es o por escrito a nuestra dirección postal, aportando copia de su DNI.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-slate-50 px-4 py-3 sm:flex sm:flex-row-reverse sm:px-6">
+                        <button type="button" onclick="closeModal('modal-privacidad')" class="inline-flex w-full justify-center rounded-md bg-brand px-3 py-2 text-sm font-semibold text-white shadow-sm hover:bg-brand-dark sm:ml-3 sm:w-auto">Cerrar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal: Política de Cookies -->
+    <div id="modal-cookies" class="fixed inset-0 z-50 hidden" aria-labelledby="modal-title" role="dialog" aria-modal="true">
+        <div class="fixed inset-0 bg-slate-900/75 transition-opacity backdrop-blur-sm" aria-hidden="true" onclick="closeModal('modal-cookies')"></div>
+        <div class="fixed inset-0 z-10 overflow-y-auto">
+            <div class="flex min-h-full items-end justify-center p-4 text-center sm:items-center sm:p-0">
+                <div class="relative transform overflow-hidden rounded-lg bg-white text-left shadow-xl transition-all sm:my-8 sm:w-full sm:max-w-4xl">
+                    <div class="bg-white px-4 pb-4 pt-5 sm:p-6 sm:pb-4 relative">
+                        <button onclick="closeModal('modal-cookies')" class="absolute top-4 right-4 text-slate-400 hover:text-slate-500">
+                            <i class="fa-solid fa-xmark text-2xl"></i>
+                        </button>
+                        <div class="sm:flex sm:items-start">
+                            <div class="mt-3 text-left sm:mt-0 sm:text-left w-full legal-content">
+                                <h1 class="text-2xl font-bold text-slate-900 mb-6 border-b pb-4">Política de Cookies</h1>
+                                
+                                <h2>1. ¿Qué son las cookies?</h2>
+                                <p>Una cookie es un fichero que se descarga en su ordenador al acceder a determinadas páginas web. Las cookies permiten a una página web, entre otras cosas, almacenar y recuperar información sobre los hábitos de navegación de un usuario o de su equipo y, dependiendo de la información que contengan y de la forma en que utilice su equipo, pueden utilizarse para reconocer al usuario.</p>
+
+                                <h2>2. ¿Qué tipos de cookies utiliza esta página web?</h2>
+                                <ul>
+                                    <li><strong>Cookies técnicas (Necesarias):</strong> Son aquéllas que permiten al usuario la navegación a través de una página web, plataforma o aplicación y la utilización de las diferentes opciones o servicios que en ella existan (ej. controlar el tráfico, identificar la sesión, acceder a partes de acceso restringido, etc.).</li>
+                                    <li><strong>Cookies de análisis:</strong> Son aquéllas que bien tratadas por nosotros o por terceros (Google Analytics), nos permiten cuantificar el número de usuarios y así realizar la medición y análisis estadístico de la utilización que hacen los usuarios del servicio ofertado.</li>
+                                    <li><strong>Cookies de personalización:</strong> Permiten al usuario acceder al servicio con algunas características de carácter general predefinidas (ej. idioma, tipo de navegador).</li>
+                                </ul>
+
+                                <h2>3. Revocación y eliminación de cookies</h2>
+                                <p>Puedes permitir, bloquear o eliminar las cookies instaladas en tu equipo mediante la configuración de las opciones del navegador instalado en tu ordenador:</p>
+                                <ul>
+                                    <li><strong>Chrome:</strong> Configuración -> Mostrar opciones avanzadas -> Privacidad -> Configuración de contenido.</li>
+                                    <li><strong>Firefox:</strong> Herramientas -> Opciones -> Privacidad -> Historial -> Configuración Personalizada.</li>
+                                    <li><strong>Internet Explorer / Edge:</strong> Herramientas -> Opciones de Internet -> Privacidad -> Configuración.</li>
+                                    <li><strong>Safari:</strong> Preferencias -> Seguridad.</li>
+                                </ul>
+
+                                <h2>4. Terceros prestadores de servicios</h2>
+                                <p>En concreto los terceros prestadores de servicios con los que hemos contratado algún servicio para el que es necesario la utilización de cookies son:</p>
+                                <ul>
+                                    <li>Google Analytics (Google LLC): Servicio de analítica web. Para prestar estos servicios, utilizan cookies que recopilan la información, incluida la dirección IP del usuario, que será transmitida, tratada y almacenada por Google en los términos fijados en la web Google.com.</li>
+                                </ul>
+                                
+                                <p class="mt-8 font-semibold">Si desea revocar su consentimiento inicial respecto a las cookies en esta sesión, pulse el siguiente botón:</p>
+                                <button onclick="resetCookies(); closeModal('modal-cookies');" class="mt-2 bg-slate-200 hover:bg-slate-300 text-slate-800 font-medium py-2 px-4 rounded transition-colors">
+                                    Revocar consentimiento de Cookies
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-slate-50 px-4 py-3 sm:flex sm:flex-row-reverse sm:px-6">
+                        <button type="button" onclick="closeModal('modal-cookies')" class="inline-flex w-full justify-center rounded-md bg-brand px-3 py-2 text-sm font-semibold text-white shadow-sm hover:bg-brand-dark sm:ml-3 sm:w-auto">Cerrar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script>
+        // Actualizar el año en el footer
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Menú móvil
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+
+        // Ocultar menú móvil al hacer clic en un enlace
+        menu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.add('hidden');
+            });
+        });
+
+        // ==========================================
+        // Lógica de Modales
+        // ==========================================
+        function openModal(id) {
+            document.getElementById(id).classList.remove('hidden');
+            document.body.classList.add('modal-open');
+        }
+
+        function closeModal(id) {
+            document.getElementById(id).classList.add('hidden');
+            document.body.classList.remove('modal-open');
+        }
+
+        // Cerrar modal con la tecla ESC
+        document.addEventListener('keydown', function(event) {
+            if (event.key === "Escape") {
+                const modals = ['modal-aviso', 'modal-privacidad', 'modal-cookies'];
+                modals.forEach(id => {
+                    if (!document.getElementById(id).classList.contains('hidden')) {
+                        closeModal(id);
+                    }
+                });
+            }
+        });
+
+        // ==========================================
+        // Lógica de Cookies
+        // ==========================================
+        const cookieBanner = document.getElementById('cookie-banner');
+
+        function checkCookies() {
+            const consent = localStorage.getItem('cookiesConsent');
+            if (!consent) {
+                // Mostrar banner
+                cookieBanner.classList.remove('translate-y-full');
+                cookieBanner.classList.add('translate-y-0');
+            } else {
+                // Ocultar banner
+                cookieBanner.classList.add('translate-y-full');
+                cookieBanner.classList.remove('translate-y-0');
+            }
+        }
+
+        function acceptCookies(acceptAll) {
+            localStorage.setItem('cookiesConsent', acceptAll ? 'all' : 'rejected');
+            cookieBanner.classList.remove('translate-y-0');
+            cookieBanner.classList.add('translate-y-full');
+            // Aquí iría la lógica para cargar Google Analytics si se acepta
+        }
+
+        function resetCookies() {
+            localStorage.removeItem('cookiesConsent');
+            checkCookies();
+        }
+
+        // Inicializar comprobación de cookies
+        // Añadimos la clase base translate-y-full (oculto por defecto) antes de chequear
+        cookieBanner.classList.add('translate-y-full');
+        setTimeout(checkCookies, 1000); // Pequeño retraso para que la animación se vea al cargar
+
+        // ==========================================
+        // Utilidades
+        // ==========================================
+        function shareLink() {
+            if (navigator.share) {
+                navigator.share({
+                    title: 'Centro Podológico Delicias',
+                    text: 'Especialistas en la salud de tus pies en Zaragoza.',
+                    url: window.location.href
+                }).catch(console.error);
+            } else {
+                // Fallback copying to clipboard
+                const dummy = document.createElement('input');
+                document.body.appendChild(dummy);
+                dummy.value = window.location.href;
+                dummy.select();
+                document.execCommand('copy');
+                document.body.removeChild(dummy);
+                alert('Enlace copiado al portapapeles');
+            }
+        }
+    </script>
+</body>
+</html>
